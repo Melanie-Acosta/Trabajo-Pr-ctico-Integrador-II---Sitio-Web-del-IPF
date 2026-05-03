@@ -1,0 +1,48 @@
+h1,h2{
+    font-weight: 700;
+    text-align: center;
+    color: #054d11;
+}
+nav {
+    background-color: #17ac30;
+    width: 100%;
+}
+nav ul {
+    display: flex;     
+    justify-content: center;  
+    list-style: none;  
+    padding: 10px 0;
+    margin: 0;
+    gap: 15%;
+    margin-bottom: 5%;
+}
+nav ul li a {
+    margin: 30px;
+    display: block;
+    color: white !important;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border-bottom: 3px solid transparent;
+    padding: 0%;
+}
+nav ul li a:hover {
+    border-bottom: 3px solid white;
+}
+#metafora {
+    text-align: center;
+    color: #054d11;
+}
+#Bienvenida {
+    text-align: center;
+    color: #054d11;
+}
+#carousel-item {
+    margin: 50%;
+    padding: 70%;
+}
+footer {
+    color: #054d11;
+    text-align: center;
+    margin-bottom: 10px;
+    margin-top: 15px;
+}
