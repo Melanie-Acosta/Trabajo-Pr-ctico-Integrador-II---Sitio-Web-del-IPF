@@ -11,7 +11,7 @@ h3 {
     align-items: center;
     gap: 25px;
     padding: 10px;
-    border-radius: 5px;
+    border-radius: 10px;
     border: 2px solid #054d11;
     background-color: #054d11;
     color: white;
@@ -22,6 +22,7 @@ li{
     margin-bottom: 5px;
 }
 body {
+    padding: 3cap;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     line-height: 1.6;
 }
